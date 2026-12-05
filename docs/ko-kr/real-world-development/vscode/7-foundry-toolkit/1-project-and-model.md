@@ -102,7 +102,7 @@ Model Playground에는 카탈로그 파일이 없습니다. 시스템 프롬프�
 1. **Models**에서 배포한 모델 이름을 선택하여 해당 모델이 미리 지정된 **Model Playground**를 엽니다. 다음 시스템 프롬프트를 붙여 넣습니다.
 
    ```text
-   You're the Backer Concierge for Tailspin Toys. Only recommend games from this catalog — never invent games, publishers, ratings, or any funding/price/date info. If a request is vague, ask one short question first.
+   당신은 Tailspin Toys의 Backer Concierge입니다. 이 카탈로그의 게임만 추천하고 게임, 게시자, 평점, 펀딩/가격/날짜 정보를 지어내지 않습니다. 요청이 모호하면 먼저 짧은 질문 하나를 합니다.
 
    CATALOG
 
